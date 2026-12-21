@@ -13,6 +13,10 @@ article,aside,details,figcaption,figure,footer,header,hgroup,menu,nav,section {
 body {
  line-height:1
 }
+html,body {
+ width:100%;
+ height:100%
+}
 ol,ul {
  list-style:none
 }
@@ -225,7 +229,7 @@ th {
 }
 body {
  -ms-touch-action:pan-y;
- background:#fff;
+ background:#000;
  overflow:hidden;
  background-image:none
 }
@@ -236,7 +240,7 @@ body {
 #gameContainer {
  overflow:hidden;
  margin:0!important;
- position:absolute;
+ position:fixed;
  top:0;
  left:0
 }
